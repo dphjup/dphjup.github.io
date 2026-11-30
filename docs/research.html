@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jiaqi Zeng — statistics undergraduate at Peking University, exploring optimization, statistical learning, and the geometry of learning algorithms.">
+  <meta name="theme-color" content="#244b50">
+  <meta property="og:title" content="Research | Jiaqi Zeng">
+  <meta property="og:type" content="website">
+  <title>Research | Jiaqi Zeng</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script src="./updates.js" defer></script>
+  <script src="./assets/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site-shell">
+  <header class="site-header">
+    <a class="name" href="./index.html">Jiaqi Zeng<span class="name-dot" aria-hidden="true">.</span></a>
+    <nav aria-label="Main navigation"><a href="./index.html">Home</a><a href="./research.html" aria-current="page">Research</a><a href="./writing.html">Writing</a><a href="./about.html">About</a></nav>
+  </header>
+  <main id="main">
+<section class="page-intro">
+  <p class="eyebrow">Research</p>
+  <h1>From behavior to understanding.</h1>
+  <p class="opening">I want to understand how the choices inside an optimization method shape learning—and how that understanding can guide better methods.</p>
+  <p>I approach this through mathematical modeling and controlled experiments, with particular interests in stochastic optimization, statistical learning, and the probabilistic and geometric structure of neural-network training.</p>
+</section>
+
+<section class="research-story" id="optimizer">
+  <p class="eyebrow">Optimizer geometry</p>
+  <h2>What does an optimizer leave behind?</h2>
+  <p class="context">Research with Ying Cui · UC Berkeley</p>
+  <p>Different optimizers can produce different training trajectories and weight structures, even for the same model. I study Muon and AdamW in GPT-2, looking at weight distributions, update geometry, and how these patterns vary across layers and training stages.</p>
+  <p>The question that interests me is what we can learn from those patterns: when they agree with the assumptions used in an analysis, and when they help explain a meaningful difference in learning behavior.</p>
+  <div class="entry-links" data-research-links="optimizer"></div>
+</section>
+
+<section class="research-story" id="subspace">
+  <p class="eyebrow">Matrix subspace optimization</p>
+  <h2>How much freedom does an update need?</h2>
+  <p class="context">Research with Kun Yuan · Peking University</p>
+  <p>Restricting updates to a low-dimensional subspace makes an optimization problem smaller. What does it take for those reduced updates to keep making progress on the original problem?</p>
+  <p>I explored decentralized instances of a matrix subspace framework, using gradient descent and gradient tracking to solve reduced subproblems. This led me to look more closely at how subspace selection, local agreement, and progress on the full objective interact.</p>
+  <div class="entry-links" data-research-links="subspace"></div>
+</section>
+
+<section class="open-questions">
+  <h2>Questions I would like to understand better</h2>
+  <ul class="question-list">
+    <li>Which properties of an update rule are useful for learning, and under what conditions?</li>
+    <li>When does a visible statistical or geometric pattern support an explanation of an algorithm's behavior?</li>
+    <li>What can we simplify in an optimization method while retaining the properties that make it effective?</li>
+  </ul>
+</section>
+</main>
+  <footer>
+    <span>Jiaqi Zeng <span aria-hidden="true">·</span> Peking University</span>
+    <div class="profile-links" data-profile-links><a href="mailto:jiaqi.zeng@stu.pku.edu.cn">Email</a><a href="https://github.com/dphjup">GitHub</a></div>
+  </footer>
+</div>
+</body>
+</html>
